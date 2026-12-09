@@ -23,4 +23,5 @@ Browser has a type (uint32) a size (uint32) and the payload with the length of s
 |  1   | Shutdown         |
 |  2   | URL change       |
 |  3   | Main Content     |
-|  4   | External Content |
+|  4   | Info of External |
+|  5   | External Content |
