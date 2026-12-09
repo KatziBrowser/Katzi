@@ -10,6 +10,7 @@ using System.Text;
 
 class Program
 {
+    static string defaultUrl = "http://katzi.org";
     public static async Task Main(string[] args)
     {
 
@@ -43,7 +44,7 @@ class Program
 
         ulong lastTime = SDL.GetPerformanceCounter();
 
-        string urlbar = "http://kur.katzi.org";
+        string urlbar = defaultUrl;
         string TextInput;
 
         Button btn_close = new Button(-35, 0, 35, 35, true);
