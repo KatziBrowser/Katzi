@@ -76,6 +76,20 @@ int main(int argc, char **argv)
 //               (int)header.size,
 //               buffer);
 
+        switch (header.type) {
+            case 1:
+                exit(0);
+                break;
+            case 2:
+                break;
+            case 3:
+                // full reload/restart
+
+            default:
+                
+                break;
+        }
+
         //later parse the message
         if (header.type == 1) {
 
