@@ -24,9 +24,7 @@ class UrlManager
 
             unsafe
             {
-                Console.WriteLine("Befor Call");
                 byte *ptr = Kurl.Katzi_Get(url, out int length);
-                Console.WriteLine("After Call");
 
                 if (ptr == null)
                 {

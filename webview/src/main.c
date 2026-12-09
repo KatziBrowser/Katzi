@@ -70,11 +70,11 @@ int main(int argc, char **argv)
 
         buffer[header.size] = '\0';
 
-        printf("received: type=%u size=%u data=\"%.*s\"\n",
-               header.type,
-               header.size,
-               (int)header.size,
-               buffer);
+//         printf("received: type=%u size=%u data=\"%.*s\"\n",
+//               header.type,
+//               header.size,
+//               (int)header.size,
+//               buffer);
 
         //later parse the message
         if (header.type == 1) {
